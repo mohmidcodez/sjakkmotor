@@ -1,0 +1,25 @@
+{
+ "mot": "19",
+ "noder": 100,
+ "motnoder": 100,
+ "partier": 200,
+ "seier": 50,
+ "remis": 27,
+ "tap": 123,
+ "poeng": 0.318,
+ "elo": [
+  -133,
+  -182,
+  -89
+ ],
+ "stillinger_per_trekk": {
+  "vi": [
+   93.9,
+   100
+  ],
+  "sf": [
+   103.8,
+   378
+  ]
+ }
+}

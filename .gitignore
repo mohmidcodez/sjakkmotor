@@ -1,0 +1,7 @@
+__pycache__/
+*.onnx
+*.npz
+*.tilstand
+data/
+package/
+*.tgz
